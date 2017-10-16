@@ -3,7 +3,7 @@
 * [ ] Simple editor - Save, Load, New files. (_3 pts_)
 * [ ] Execute SQLite queries with an established connection. (_3 pts_)
 * [ ] Output query results to Text and GridBox; include toolbar checkbox with method. (_3 pts_)
-* [ ] Add Object Explorer to sidebar - _views, stored procs, etc._ (_8 pts_)
+* [ ] Add Object Explorer to sidebar - _tables, views, and other items._ (_8 pts_)
 
 ## Future Features
 * Copy output from gridbox, and copy with headers.
